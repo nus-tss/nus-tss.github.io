@@ -2,6 +2,8 @@
 layout: page
 ---
 
+<img src="/images/TSSlogo.png" alt="TSS group working with emerging waves in tech"/>
+
 We are the <b>Trustworthy and Secure Software (TSS)</b> group at the National University of Singapore led by Prof. <a href="https://abhikrc.com/">Abhik Roychoudhury</a>. In our research, we strive to enable secure and trustworthy software systems. In line with this, we focus on agentic AI and software testing / analysis, and in particular contribute to the areas of [Automated Program Repair](https://nus-apr.github.io), [Fuzzing](/fuzzing/) and trustworthy systems in general.
 
 <br>
