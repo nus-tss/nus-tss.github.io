@@ -1,10 +1,10 @@
 ---
 layout: fuzzing
-title: "Vacancies"
+title: "News"
 permalink: /fuzzing/news/index.html
 
-pdf: <i class="fa fa-file-pdf-o"></i>
-download: <i class="fa fa-download"></i>
+pdf: <i class="fa fa-file-pdf-o" aria-hidden="true"></i><span class="visually-hidden">PDF</span>
+download: <i class="fa fa-download" aria-hidden="true"></i><span class="visually-hidden">Download</span>
 ---
 * March 2026: Announced <a href="https://medium.com/@abhik.roychoudhury/verigrey-grey-behaviors-in-agents-2611ec72722f"> VeriGrey</a> work for agent security on OpenClaw and other agents. 
 * May, 2024: <a href="#may-2024">Abhik Roychoudhury has co-chaired ICSE 2024 in Lisbon, the premier International Conference on Software Engineering.</a>
@@ -13,10 +13,8 @@ download: <i class="fa fa-download"></i>
 
 
 <br>
-<div id='mar-2026'/>
----
-<br>
-<div class="row">
+<hr>
+<div class="row" id="mar-2026">
     <div class="col-sm-8">
         <div class="news-title">VeriGrey work on agent security announced.</div>
         <div class="news-time">Mar, 2026</div>
@@ -33,10 +31,8 @@ download: <i class="fa fa-download"></i>
 <br>
 
 
-<div id='may-2024'/>
----
-<br>
-<div class="row">
+<hr>
+<div class="row" id="may-2024">
     <div class="col-sm-8">
         <div class="news-title">Abhik Roychoudhury has co-chaired ICSE 2024 in Lisbon, the premier International Conference on Software Engineering.</div>
         <div class="news-time">May, 2024</div>
@@ -53,10 +49,8 @@ download: <i class="fa fa-download"></i>
 </div>
 <br>
 
-<div id='july-2023'/>
----
-<br>
-<div class="row">
+<hr>
+<div class="row" id="july-2023">
     <div class="col-sm-8">
         <div class="news-title">New research project funded!</div>
         <div class="news-time">July, 2023</div>
@@ -74,10 +68,8 @@ download: <i class="fa fa-download"></i>
 <br>
 
 
-<div id='april-2022'/>
----
-<br>
-<div class="row">
+<hr>
+<div class="row" id="april-2022">
     <div class="col-sm-8">
         <div class="news-title">
             Abhik Roychoudhury honored with IEEE New Directions Award

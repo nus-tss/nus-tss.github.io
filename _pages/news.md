@@ -24,10 +24,8 @@ permalink: /news/index.html
 * January, 2022: <a href="#january-2022">Oracle supports our research on program repair.</a>
 
 <br>
-<div id='jun-2026'/>
----
-<br>
-<div class="row">
+<hr>
+<div class="row" id="jun-2026-ai4pr">
     <div class="col-sm-8">
         <div class="news-title">NRF AI for Science Project launched</div>
         <div class="news-time">June, 2026</div>
@@ -42,13 +40,12 @@ permalink: /news/index.html
         <a href="https://abhikrc.com"><img src="{{ 'images/news/AI4S.jpeg' | relative_url }}" width="200" alt="AI4S Project Co-leads" /></a>
         
     </div>
+</div>
 
 
 <br>
-<div id='jun-2026'/>
----
-<br>
-<div class="row">
+<hr>
+<div class="row" id="jun-2026">
     <div class="col-sm-8">
         <div class="news-title">Ruijie Meng receives Best PhD Thesis Award</div>
         <div class="news-time">June, 2026</div>
@@ -62,10 +59,8 @@ permalink: /news/index.html
 </div>
 
 <br>
-<div id='may-2026'/>
----
-<br>
-<div class="row">
+<hr>
+<div class="row" id="may-2026">
     <div class="col-sm-8">
         <div class="news-title">AutoCodeRover research becomes a commercial product !</div>
         <div class="news-time">May, 2026</div>
@@ -84,10 +79,8 @@ permalink: /news/index.html
 <br>
 
 
-<div id='mar-2026'/>
----
-<br>
-<div class="row">
+<hr>
+<div class="row" id="mar-2026">
     <div class="col-sm-8">
         <div class="news-title">Zhengxiong Luo receives NRF Postdoc Award</div>
         <div class="news-time">March, 2026</div>
@@ -101,10 +94,8 @@ permalink: /news/index.html
 </div>
 <br>
 
-<div id='jan-2026'/>
----
-<br>
-<div class="row">
+<hr>
+<div class="row" id="jan-2026">
     <div class="col-sm-8">
         <div class="news-title">Zhiyu Fan joins Microsoft Research Cambridge.</div>
         <div class="news-time">Jan, 2026</div>
@@ -118,10 +109,8 @@ permalink: /news/index.html
 </div>
 <br>
 
-<div id='jan-2025'/>
----
-<br>
-<div class="row">
+<hr>
+<div class="row" id="jan-2025">
     <div class="col-sm-8">
         <div class="news-title">Abhik Roychoudhury becomes ACM Fellow.</div>
         <div class="news-time">Jan, 2025</div>
@@ -135,10 +124,8 @@ permalink: /news/index.html
 </div>
 <br>
 
-<div id='august-2023'/>
----
-<br>
-<div class="row">
+<hr>
+<div class="row" id="august-2023">
     <div class="col-sm-8">
         <div class="news-title">Yannic Noller joins SUTD as Assistant Professor.</div>
         <div class="news-time">August, 2023</div>
@@ -151,10 +138,8 @@ permalink: /news/index.html
 </div>
 <br>
 
-<div id='june-2023'/>
----
-<br>
-<div class="row">
+<hr>
+<div class="row" id="june-2023">
     <div class="col-sm-12">
         <div class="news-title">New group webpage launched!</div>
         <div class="news-time">June, 2023</div>
@@ -164,10 +149,8 @@ permalink: /news/index.html
 <br>
 
 
-<div id='april-2023'/>
----
-<br>
-<div class="row">
+<hr>
+<div class="row" id="april-2023">
     <div class="col-sm-8">
         <div class="news-title">
             Shin Hwei Tan joins Concordia University.
@@ -185,10 +168,8 @@ permalink: /news/index.html
 <br>
 
 
-<div id='january-2023'/>
----
-<br>
-<div class="row">
+<hr>
+<div class="row" id="january-2023">
     <div class="col-sm-8">
         <div class="news-title">
             2023 ICSE MIP Award for SemFix
@@ -209,10 +190,8 @@ permalink: /news/index.html
 <br>
 
 
-<div id='november-2022'/>
----
-<br>
-<div class="row">
+<hr>
+<div class="row" id="november-2022">
     <div class="col-sm-12">
         <div class="news-title">
             Foundations of Software Engineering (ESEC-FSE) 2022 in Singapore
@@ -228,10 +207,8 @@ permalink: /news/index.html
 <br>
 
 
-<div id='august-2022'/>
----
-<br>
-<div class="row">
+<hr>
+<div class="row" id="august-2022">
     <div class="col-sm-8">
         <div class="news-title">
             Five-year research program on <a href="https://nus-apr.github.io">Program Repair</a> starts
@@ -244,17 +221,15 @@ permalink: /news/index.html
         </div>
     </div>
     <div class="col-sm-4 mx-auto my-auto" align="center">
-        <a href="/images/apr_logo.jpg"><img src="{{ 'images/apr_logo_transparent.png' | relative_url }}" width="100" alt="APR Logo"/></a>
-        <a href="/launch-event"><img src="{{ 'images/news/launch-banner.jpeg' | relative_url }}" width="220" alt="APR Launch Event: November 11"/></a>
+        <a href="https://nus-apr.github.io"><img src="{{ 'images/apr_logo_transparent.png' | relative_url }}" width="100" alt="APR Logo"/></a>
+        <a href="https://nus-apr.github.io/launch-event/"><img src="{{ 'images/news/launch-banner.jpeg' | relative_url }}" width="220" alt="APR Launch Event: November 11"/></a>
     </div>
 </div>
 <br>
 
 
-<div id='april-2022'/>
----
-<br>
-<div class="row">
+<hr>
+<div class="row" id="april-2022">
     <div class="col-sm-8">
         <div class="news-title">
             Professor Abhik Roychoudhury recognised with IEEE New Directions Award
@@ -279,10 +254,8 @@ permalink: /news/index.html
 
 
 
-<div id='january-2022'/>
----
-<br>
-<div class="row">
+<hr>
+<div class="row" id="january-2022">
     <div class="col-sm-8">
         <div class="news-title">
             Oracle supports our research on program repair
