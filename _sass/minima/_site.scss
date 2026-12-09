@@ -1,0 +1,70 @@
+/* Site-wide additions (accessibility, image sizing, member cards). */
+
+/* Bootstrap 3 helper still used in markup; Bootstrap 5 calls it .img-fluid. */
+.img-responsive {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+/* Never let content images overflow their column. */
+.page-content img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Replaces <font color="#FF0000">; darker red that passes WCAG AA contrast. */
+.text-highlight {
+  color: #c00000;
+}
+
+/* Team member cards: same look as the previous h4/h5 markup. */
+.member-name {
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 22px;
+  margin: 0 0 15px;
+}
+
+.member-role {
+  margin: 0 0 15px;
+}
+
+/* Visible keyboard focus for the people tabs. */
+.tab:focus-visible {
+  outline: 2px solid $brand-color;
+  outline-offset: 2px;
+}
+
+/* Home page photo grid: captions under each photo. */
+.photo-grid figure {
+  margin: 0 0 1rem;
+}
+
+.photo-grid figcaption {
+  margin-top: 0.25rem;
+}
+
+/* Contact page address block. */
+address {
+  font-style: normal;
+}
+
+/* Tab labels on the People page (previously <h4><b>). */
+.tab-label {
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 22px;
+}
+
+/* Fuzz Testing section tabs: Bootstrap's default link blue (#0d6efd) is
+   below 4.5:1 contrast on the page background; use the site link colour. */
+.nav-pills .nav-link:not(.active) {
+  color: $brand-color;
+}
+
+/* Research page project table: keep links underlined (as before) so they
+   stand out from the surrounding text without relying on colour alone. */
+.post-content td a {
+  text-decoration: underline;
+}

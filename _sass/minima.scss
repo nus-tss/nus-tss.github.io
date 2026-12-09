@@ -12,7 +12,7 @@ $spacing-unit: 30px !default;
 
 $text-color: #111 !default;
 $background-color: #fdfdfd !default;
-$brand-color: #2a7ae2 !default;
+$brand-color: #1f63c0 !default; // was #2a7ae2; darkened to meet WCAG AA contrast (4.5:1) on the page background
 
 $grey-color: #828282 !default;
 $grey-color-light: lighten($grey-color, 40%) !default;
@@ -44,7 +44,6 @@ $nav-collap-thres: 800px !default;
   font-size: $base-font-size * $ratio;
 }
 
-@import "bootstrap";
 
 // Import partials.
 @import "minima/base",
@@ -55,5 +54,6 @@ $nav-collap-thres: 800px !default;
 "minima/media",
 "minima/team",
 "minima/news",
-"minima/bootstrap-mod"
+"minima/bootstrap-mod",
+"minima/site"
 ;
