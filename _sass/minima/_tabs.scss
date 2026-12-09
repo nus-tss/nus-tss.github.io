@@ -43,10 +43,10 @@ body {
   display: inline;
   text-align: center;
   // padding: 9px 20px;
-  color: #999;
+  color: #666; // was #999 (2.8:1); #666 meets WCAG AA contrast
   border-bottom: 3px solid transparent;
   border-bottom-color: transparent;
-  font-size: meidum;
+  font-size: medium;
   transition: color .1s ease-in-out;
   line-height: 20px;
   text-decoration: none;

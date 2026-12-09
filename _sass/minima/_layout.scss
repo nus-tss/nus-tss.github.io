@@ -197,7 +197,8 @@
 // }
 
 /* Show the direct sub nested-dropdowns when hovering the list item */
-.nested-dropdowns li:hover > ul {
+.nested-dropdowns li:hover > ul,
+.nested-dropdowns li:focus-within > ul {
   display: block;
 }
 

@@ -10,31 +10,39 @@ We are the <b>Trustworthy and Secure Software (TSS)</b> group at the National Un
 
 <b> Principal Investigator:</b> <a href="https://abhikrc.com">Abhik Roychoudhury</a>
 <br>
-<b>Admin Manager:</b> Smitha, smithae@nus.edu.sg
+<b>Admin Manager:</b> Smitha, <a href="mailto:smithae@nus.edu.sg">smithae@nus.edu.sg</a>
 <br>
 <b>Group Coordinator in charge of group meetings:</b>  <a href="https://aryaze.github.io/">Aryaz Eghbali</a>
 
 <br>
 
 <br>
-<div class="row">
+<div class="row photo-grid">
   <div class="col-sm">
-    <img src="/images/news/WithGuests.JPG" alt="University Awards 2026"/>
-    	With guests at University Awards 2026 after receiving University Research Recognition Award.
+    <figure>
+      <img src="/images/news/WithGuests.JPG" alt="University Awards 2026" loading="lazy"/>
+      <figcaption>With guests at University Awards 2026 after receiving University Research Recognition Award.</figcaption>
+    </figure>
   </div>
   <div class="col-sm">
-    <img src="/images/team/tss.jpg" alt="Group Photo in Aug 2024"/>
-    	Photo with students after receiving inaugural NUS Outstanding Graduate Mentor Award in 2024.
+    <figure>
+      <img src="/images/team/tss.jpg" alt="Group Photo in Aug 2024" loading="lazy"/>
+      <figcaption>Photo with students after receiving inaugural NUS Outstanding Graduate Mentor Award in 2024.</figcaption>
+    </figure>
   </div>
 </div>
-<div class="row">
+<div class="row photo-grid">
 <div class="col-sm">
-    <img src="/images/team/P4.jpg" alt="Recently graduated students in 2026"/>
-    	Dinner Photo with recent graduates in 2026.
+    <figure>
+      <img src="/images/team/P4.jpg" alt="Recently graduated students in 2026" loading="lazy"/>
+      <figcaption>Dinner Photo with recent graduates in 2026.</figcaption>
+    </figure>
   </div>
   <div class="col-sm">
-    <img src="/images/team/P1.jpeg" alt="Recently graduated students in 2018"/>
-    	Lunch Photo with recent graduates in 2018.
+    <figure>
+      <img src="/images/team/P1.jpeg" alt="Recently graduated students in 2018" loading="lazy"/>
+      <figcaption>Lunch Photo with recent graduates in 2018.</figcaption>
+    </figure>
   </div>
 </div>
 

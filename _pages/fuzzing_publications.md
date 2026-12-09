@@ -3,16 +3,16 @@ layout: fuzzing
 title: "Publications"
 permalink: /fuzzing/publications/index.html
 
-pdf: <i class="fa fa-file-pdf-o"></i>
-video: <i class="fa fa-film"></i>
-code: <i class="fa fa-github"></i>
-doi: <i class="fa fa-link"></i>
-bibtex: <i class="fa fa-paperclip"></i>
-slides: <i class="fa fa-slideshare"></i>
-artifact: <i class="fa fa-file-archive-o"></i>
-website: <i class="fa fa-window-restore"></i>
-poster: <i class="fa fa-bar-chart"></i>
-news: <i class="fa fa-newspaper-o"></i>
+pdf: <i class="fa fa-file-pdf-o" aria-hidden="true"></i><span class="visually-hidden">PDF</span>
+video: <i class="fa fa-film" aria-hidden="true"></i><span class="visually-hidden">Video</span>
+code: <i class="fa fa-github" aria-hidden="true"></i><span class="visually-hidden">Code</span>
+doi: <i class="fa fa-link" aria-hidden="true"></i><span class="visually-hidden">DOI</span>
+bibtex: <i class="fa fa-paperclip" aria-hidden="true"></i><span class="visually-hidden">BibTeX</span>
+slides: <i class="fa fa-slideshare" aria-hidden="true"></i><span class="visually-hidden">Slides</span>
+artifact: <i class="fa fa-file-archive-o" aria-hidden="true"></i><span class="visually-hidden">Artifact</span>
+website: <i class="fa fa-window-restore" aria-hidden="true"></i><span class="visually-hidden">Website</span>
+poster: <i class="fa fa-bar-chart" aria-hidden="true"></i><span class="visually-hidden">Poster</span>
+news: <i class="fa fa-newspaper-o" aria-hidden="true"></i><span class="visually-hidden">News</span>
 ---
 
 ### Recent Publications

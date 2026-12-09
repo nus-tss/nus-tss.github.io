@@ -5,10 +5,12 @@ layout: page
 <h1>Fuzz Testing</h1>
 <br>
 
-<nav class="nav nav-pills flex-column flex-sm-row">
+{%- comment -%} Sub-pages come from the "Fuzz Testing" entry in _data/navigation.yml. {%- endcomment -%}
+{%- assign fuzzing_menu = site.data.navigation | where: "title", "Fuzz Testing" | first -%}
+<nav class="nav nav-pills flex-column flex-sm-row" aria-label="Fuzz Testing sections">
   {% assign curr_url = page.permalink | remove: '/index.html' %}
-  {% for link in site.data.fuzzing-nav %}
-    <a class="flex-sm-fill text-sm-center nav-link {% if curr_url == link.url %}active{% endif %}" href="{{ link.url }}">
+  {% for link in fuzzing_menu.sublinks %}
+    <a class="flex-sm-fill text-sm-center nav-link {% if curr_url == link.url %}active{% endif %}" href="{{ link.url | relative_url }}"{% if curr_url == link.url %} aria-current="page"{% endif %}>
       <b>{{ link.title }}</b>
     </a>
   {% endfor %}

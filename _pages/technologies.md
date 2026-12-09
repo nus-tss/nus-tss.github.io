@@ -3,16 +3,16 @@ layout: page
 title: "Technologies"
 permalink: /technologies/index.html
 
-pdf: <i class="fa fa-file-pdf-o"></i>
-video: <i class="fa fa-film"></i>
-code: <i class="fa fa-github"></i>
-doi: <i class="fa fa-link"></i>
-bibtex: <i class="fa fa-paperclip"></i>
-slides: <i class="fa fa-slideshare"></i>
-artifact: <i class="fa fa-file-archive-o"></i>
-website: <i class="fa fa-window-restore"></i>
-poster: <i class="fa fa-bar-chart"></i>
-news: <i class="fa fa-newspaper-o"></i>
+pdf: <i class="fa fa-file-pdf-o" aria-hidden="true"></i><span class="visually-hidden">PDF</span>
+video: <i class="fa fa-film" aria-hidden="true"></i><span class="visually-hidden">Video</span>
+code: <i class="fa fa-github" aria-hidden="true"></i><span class="visually-hidden">Code</span>
+doi: <i class="fa fa-link" aria-hidden="true"></i><span class="visually-hidden">DOI</span>
+bibtex: <i class="fa fa-paperclip" aria-hidden="true"></i><span class="visually-hidden">BibTeX</span>
+slides: <i class="fa fa-slideshare" aria-hidden="true"></i><span class="visually-hidden">Slides</span>
+artifact: <i class="fa fa-file-archive-o" aria-hidden="true"></i><span class="visually-hidden">Artifact</span>
+website: <i class="fa fa-window-restore" aria-hidden="true"></i><span class="visually-hidden">Website</span>
+poster: <i class="fa fa-bar-chart" aria-hidden="true"></i><span class="visually-hidden">Poster</span>
+news: <i class="fa fa-newspaper-o" aria-hidden="true"></i><span class="visually-hidden">News</span>
 ---
 
 ## Software Benchmarks and Productivity Tools
@@ -20,7 +20,7 @@ news: <i class="fa fa-newspaper-o"></i>
 
 ### 1. Program repair tools
 
-* **[FixMorph](https://fixmorph.github.io)**: Automated repair of Linux code, ISSTA 2021 [{{page.pdf}}](https://abhikrc.com/pdf/ISSTA21.pdf) <font color="#FF0000">(Best Artifact award)</font>
+* **[FixMorph](https://fixmorph.github.io)**: Automated repair of Linux code, ISSTA 2021 [{{page.pdf}}](https://abhikrc.com/pdf/ISSTA21.pdf) <span class="text-highlight">(Best Artifact award)</span>
 * **[CPR](https://cpr-tool.github.io)**: Concolic Program Repair tool, PLDI 2021 [{{page.pdf}}](https://abhikrc.com/pdf/PLDI21.pdf) (released April 2021)
 * **[Angelix](http://angelix.io)**: Semantic Program Repair, ICSE 2016 [{{page.pdf}}](https://abhikrc.com/pdf/ICSE16-angelix.pdf) (released February 2016)
 * **[SemFix](http://angelix.io#semfix)**: First semantic program repair tool, ICSE 2013 [{{page.pdf}}](https://abhikrc.com/pdf/ICSE13-SEMFIX.pdf)
@@ -44,5 +44,5 @@ programs using symbolic execution - Released 2019.
 programs using taint analysis - Released 2019.
 * [CoreBench](http://www.comp.nus.edu.sg/~release/corebench): A set of benchmarks containing realistic regression errors, as opposed to seeded errors, ISSTA 2014 [{{page.pdf}}](https://abhikrc.com/pdf/issta14.pdf)
 * [Chronos for multi-cores](http://www.comp.nus.edu.sg/~rpembed/chronos-multi-core.html): the *first* execution time analysis tool for multi-core platforms.
-* [Chronos](http://www.comp.nus.edu.sg/~rpembed/chronos): Worst-case Execution Time (WCET) Analysis for C programs with users in around <font color="#FF0000">110</font> organizations (universities &amp; companies); used in under-graduate teaching in universities outside NUS, and successful participant in first WCET Tool Challenge in 2006.
+* [Chronos](http://www.comp.nus.edu.sg/~rpembed/chronos): Worst-case Execution Time (WCET) Analysis for C programs with users in around <span class="text-highlight">110</span> organizations (universities &amp; companies); used in under-graduate teaching in universities outside NUS, and successful participant in first WCET Tool Challenge in 2006.
 * [Memory Model Sensitive Assertion Checker for C# Programs](http://www.comp.nus.edu.sg/~release/mmchecker)

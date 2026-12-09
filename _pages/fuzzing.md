@@ -3,8 +3,8 @@ layout: fuzzing
 title: "Fuzz Testing"
 permalink: /fuzzing/index.html
 
-download: <i class="fa fa-download"></i>
-pdf: <i class="fa fa-file-pdf-o"></i>
+download: <i class="fa fa-download" aria-hidden="true"></i><span class="visually-hidden">Download</span>
+pdf: <i class="fa fa-file-pdf-o" aria-hidden="true"></i><span class="visually-hidden">PDF</span>
 ---
 
 <img src="{{ 'images/apr_logo_transparent.png' | relative_url }}" width="200" alt="Fuzzing" style="float:left; margin: 0px 15px 0px 0px;" />

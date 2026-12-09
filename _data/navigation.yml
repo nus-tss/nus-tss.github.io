@@ -14,7 +14,7 @@
   url: /research/
 
 - title: "APR"
-  url: /apr
+  url: https://nus-apr.github.io
 
 - title: "Fuzz Testing"
   url: /fuzzing

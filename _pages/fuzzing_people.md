@@ -6,21 +6,21 @@ permalink: /fuzzing/people/index.html
 
 <!-- ### People -->
 
-<ul class="tabs">
-  <li data-tab-target="#pi" class="active tab"><h4><b>Principal Investigators</b></h4></li>
-  <li data-tab-target="#collab" class="tab"><h4><b>Collaborators</b></h4></li>
-  <li data-tab-target="#ss" class="tab"><h4><b>Staff and Students</b></h4></li>
+<ul class="tabs" role="tablist" aria-label="People">
+  <li data-tab-target="#pi" id="tab-pi" class="active tab" role="tab" aria-controls="pi" aria-selected="true" tabindex="0"><span class="tab-label">Principal Investigators</span></li>
+  <li data-tab-target="#collab" id="tab-collab" class="tab" role="tab" aria-controls="collab" aria-selected="false" tabindex="-1"><span class="tab-label">Collaborators</span></li>
+  <li data-tab-target="#ss" id="tab-ss" class="tab" role="tab" aria-controls="ss" aria-selected="false" tabindex="-1"><span class="tab-label">Staff and Students</span></li>
   <!--<li data-tab-target="#affil" class="tab"><h4><b>Alumni / Additional Affiliates</b></h4></li>-->
 </ul>
 
 
 <div class="tab-content">
 
-<div id="pi" data-tab-content class="active">
+<div id="pi" role="tabpanel" aria-labelledby="tab-pi" data-tab-content class="active">
 
 <div class="person">
   <div class="profile">
-    <img class="profile-img" src="{{ 'images/people/abhik.jpg' | relative_url }}"/>
+    <img class="profile-img" src="{{ 'images/people/abhik.jpg' | relative_url }}" alt="Photo of Abhik Roychoudhury" loading="lazy"/>
   </div>
   <div class="description">
     <div class="name"><a href="https://abhikrc.com/">Abhik Roychoudhury</a>, PI</div>
@@ -35,7 +35,7 @@ permalink: /fuzzing/people/index.html
 
 <div class="person">
   <div class="profile">
-    <img class="profile-img" src="{{ 'images/people/liangzk.jpg' | relative_url }}"/>
+    <img class="profile-img" src="{{ 'images/people/liangzk.jpg' | relative_url }}" alt="Photo of Zhenkai Liang" loading="lazy"/>
   </div>
   <div class="description">
     <div class="name"><a href="https://www.comp.nus.edu.sg/cs/people/liangzk/">Zhenkai Liang</a>, Co-PI</div>
@@ -50,7 +50,7 @@ permalink: /fuzzing/people/index.html
 
 <div class="person">
   <div class="profile">
-    <img class="profile-img" src="{{ 'images/people/umang.png' | relative_url }}"/>
+    <img class="profile-img" src="{{ 'images/people/umang.png' | relative_url }}" alt="Photo of Umang Mathur" loading="lazy"/>
   </div>
   <div class="description">
     <div class="name"><a href="https://www.comp.nus.edu.sg/~umathur/">Umang Mathur</a>, Co-PI</div>
@@ -65,7 +65,7 @@ permalink: /fuzzing/people/index.html
 
 <div class="person">
   <div class="profile">
-    <img class="profile-img" src="{{ 'images/people/manuel.jpg' | relative_url }}"/>
+    <img class="profile-img" src="{{ 'images/people/manuel.jpg' | relative_url }}" alt="Photo of Manuel Rigger" loading="lazy"/>
   </div>
   <div class="description">
     <div class="name"><a href="https://www.manuelrigger.at/">Manuel Rigger</a>, Co-PI</div>
@@ -80,11 +80,11 @@ permalink: /fuzzing/people/index.html
 
 
 
-<div id="collab" data-tab-content>
+<div id="collab" role="tabpanel" aria-labelledby="tab-collab" data-tab-content>
 
 <div class="person">
   <div class="profile">
-    <img class="profile-img" src="{{ 'images/people/marcel.jpg' | relative_url }}"/>
+    <img class="profile-img" src="{{ 'images/people/marcel.jpg' | relative_url }}" alt="Photo of Marcel Böhme" loading="lazy"/>
   </div>
   <div class="description">
     <div class="name"><a href="https://mboehme.github.io">Marcel Böhme</a></div>
@@ -99,7 +99,7 @@ permalink: /fuzzing/people/index.html
 
 <div class="person">
   <div class="profile">
-    <img class="profile-img" src="{{ 'images/people/dirk_beyer.jpg' | relative_url }}"/>
+    <img class="profile-img" src="{{ 'images/people/dirk_beyer.jpg' | relative_url }}" alt="Photo of Dirk Beyer" loading="lazy"/>
   </div>
   <div class="description">
     <div class="name"><a href="https://www.sosy-lab.org/people/beyer/">Dirk Beyer</a></div>
@@ -114,7 +114,7 @@ permalink: /fuzzing/people/index.html
 
 <div class="person">
   <div class="profile">
-    <img class="profile-img" src="{{ 'images/people/mathias_payer.jpg' | relative_url }}"/>
+    <img class="profile-img" src="{{ 'images/people/mathias_payer.jpg' | relative_url }}" alt="Photo of Mathias Payer" loading="lazy"/>
   </div>
   <div class="description">
     <div class="name"><a href="https://nebelwelt.net">Mathias Payer</a></div>
@@ -130,7 +130,7 @@ permalink: /fuzzing/people/index.html
 
 <div class="person">
   <div class="profile">
-    <img class="profile-img" src="{{ 'images/people/jonathan-pan.jpg' | relative_url }}"/>
+    <img class="profile-img" src="{{ 'images/people/jonathan-pan.jpg' | relative_url }}" alt="Photo of Jonathan Pan" loading="lazy"/>
   </div>
   <div class="description">
     <div class="name"><a href="https://www.linkedin.com/in/dr-jonathan-pan-b6590491/?originalSubdomain=sg">Jonathan Pan</a></div>
@@ -146,7 +146,7 @@ permalink: /fuzzing/people/index.html
 
 <div class="person">
   <div class="profile">
-    <img class="profile-img" src="{{ 'images/people/gosst.jpg' | relative_url }}"/>
+    <img class="profile-img" src="{{ 'images/people/gosst.jpg' | relative_url }}" alt="Google Open Source Security team" loading="lazy"/>
   </div>
   <div class="description">
     <div class="name"><a href="https://google.github.io/fuzzbench/">Fuzzing team on the Google Open Source Security team</a></div>
@@ -166,11 +166,11 @@ permalink: /fuzzing/people/index.html
 
 
 
-<div id="ss" data-tab-content>
+<div id="ss" role="tabpanel" aria-labelledby="tab-ss" data-tab-content>
 
 <div class="person">
   <div class="profile">
-    <img class="profile-img" src="{{ 'images/people/luozx.jpg' | relative_url }}"/>
+    <img class="profile-img" src="{{ 'images/people/luozx.jpg' | relative_url }}" alt="Photo of Zhengxiong Luo" loading="lazy"/>
   </div>
   <div class="description">
     <div class="name"><a href="https://fouzhe.github.io/">Zhengxiong Luo</a></div>
@@ -186,7 +186,7 @@ permalink: /fuzzing/people/index.html
 
 <div class="person">
   <div class="profile">
-    <img class="profile-img" src="{{ 'images/people/ruijie.jpg' | relative_url }}"/>
+    <img class="profile-img" src="{{ 'images/people/ruijie.jpg' | relative_url }}" alt="Photo of Ruijie Meng" loading="lazy"/>
   </div>
   <div class="description">
     <div class="name"><a href="https://mengrj.github.io">Ruijie Meng</a></div>
@@ -203,7 +203,7 @@ permalink: /fuzzing/people/index.html
 
 <div class="person">
   <div class="profile">
-    <img class="profile-img" src="{{ 'images/people/yuancheng.jpg' | relative_url }}"/>
+    <img class="profile-img" src="{{ 'images/people/yuancheng.jpg' | relative_url }}" alt="Photo of Yuancheng Jiang" loading="lazy"/>
   </div>
   <div class="description">
     <div class="name"><a href="https://yuanchengjiang.github.io/">Yuancheng Jiang</a></div>
@@ -219,7 +219,7 @@ Yuancheng Jiang is a Ph.D. candidate at the School of Computing, National Univer
 
 <div class="person">
   <div class="profile">
-    <img class="profile-img" src="{{ 'images/people/dylan.jpeg' | relative_url }}"/>
+    <img class="profile-img" src="{{ 'images/people/dylan.jpeg' | relative_url }}" alt="Photo of Dylan J. Wolff" loading="lazy"/>
   </div>
   <div class="description">
     <div class="name"><a href="https://dylanjwolff.com">Dylan J. Wolff</a></div>
@@ -236,7 +236,7 @@ Yuancheng Jiang is a Ph.D. candidate at the School of Computing, National Univer
 
 <div class="person">
   <div class="profile">
-    <img class="profile-img" src="{{ 'images/people/zhao-huan.jpeg' | relative_url }}"/>
+    <img class="profile-img" src="{{ 'images/people/zhao-huan.jpeg' | relative_url }}" alt="Photo of Zhao Huan" loading="lazy"/>
   </div>
   <div class="description">
     <div class="name">Zhao Huan</div>
@@ -253,7 +253,7 @@ Yuancheng Jiang is a Ph.D. candidate at the School of Computing, National Univer
 
 <div class="person">
   <div class="profile">
-    <img class="profile-img" src="{{ 'images/people/shi-zheng.jpg' | relative_url }}"/>
+    <img class="profile-img" src="{{ 'images/people/shi-zheng.jpg' | relative_url }}" alt="Photo of Shi Zheng" loading="lazy"/>
   </div>
   <div class="description">
     <div class="name"><a href="https://www.comp.nus.edu.sg/~zs357/">Shi Zheng</a></div>
@@ -270,7 +270,7 @@ Yuancheng Jiang is a Ph.D. candidate at the School of Computing, National Univer
 
 <div class="person">
   <div class="profile">
-    <img class="profile-img" src="{{ 'images/people/ivan.jpg' | relative_url }}"/>
+    <img class="profile-img" src="{{ 'images/people/ivan.jpg' | relative_url }}" alt="Photo of Ho Han Kit Ivan" loading="lazy"/>
   </div>
   <div class="description">
     <div class="name">Ho Han Kit Ivan</div>
