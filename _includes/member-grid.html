@@ -1,0 +1,86 @@
+{%- comment -%}
+  Renders team members two per row.
+  Usage: {% include member-grid.html members=site.data.team.student kind="student" %}
+  kind is one of: professor, student, staff, phd-alumni, postdoc-alumni
+  A missing photo file falls back to images/team/individuals/placeholder.svg.
+{%- endcomment -%}
+{%- assign members = include.members -%}
+{%- assign kind = include.kind -%}
+{%- for member in members -%}
+{%- assign even_odd = forloop.index0 | modulo: 2 -%}
+{%- if even_odd == 0 %}
+<div class="row row-buffer">
+{%- endif %}
+  <div class="col-sm-6 clearfix column-buffer">
+    {%- assign photo_path = '/images/team/individuals/' | append: member.photo -%}
+    {%- assign photo_file = site.static_files | where: "path", photo_path | first -%}
+    {%- unless photo_file -%}{%- assign photo_path = '/images/team/individuals/placeholder.svg' -%}{%- endunless %}
+    <img class="img-responsive team-pic" src="{{ photo_path | relative_url }}" alt="Photo of {{ member.name | strip }}" loading="lazy">
+    <h3 class="member-name">
+      {%- if member.website -%}
+      <a href="{{ member.website }}" target="_blank" rel="noopener">{{ member.name }}</a>
+      {%- else -%}
+      {{ member.name }}
+      {%- endif -%}
+    </h3>
+
+    {%- case kind -%}
+    {%- when "professor" %}
+    <p class="member-role"><i>{{ member.role }}</i></p>
+
+    {%- when "student" %}
+    <i>Joined {{ member.joined }}{% if member.role %} ({{ member.role | strip }}){% endif %}</i>
+    <ul class="team-info">
+      {%- if member.topic %}
+      <li>{{ member.topic }}.</li>
+      {%- endif -%}
+      {%- if member.coadvisor %}
+      <li>Co-advised with {{ member.coadvisor }}.</li>
+      {%- endif %}
+    </ul>
+
+    {%- when "staff" %}
+    <p class="member-role"><i>{{ member.role }}</i></p>
+    <ul class="team-info">
+      {%- if member.info %}
+      <li>{{ member.info }}</li>
+      {%- endif -%}
+      {%- if member.topic %}
+      <li>{{ member.topic }}</li>
+      {%- endif %}
+    </ul>
+
+    {%- when "phd-alumni" %}
+    <i>Graduated {{ member.graduated }}{% if member.coadvisor %}, co-advisor {{ member.coadvisor }}{% endif %}</i>
+    <ul class="team-info">
+      {%- if member.thesis-title -%}
+        {%- if member.thesis-link %}
+      <li><a href="{{ member.thesis-link }}" target="_blank" rel="noopener">{{ member.thesis-title }}.</a></li>
+        {%- else %}
+      <li>{{ member.thesis-title }}.</li>
+        {%- endif -%}
+      {%- endif -%}
+      {%- if member.award %}
+      <li>{{ member.award }}.</li>
+      {%- endif -%}
+      {%- if member.next %}
+      <li>{{ member.next }}.</li>
+      {%- endif %}
+    </ul>
+
+    {%- when "postdoc-alumni" %}
+    <i>{{ member.role-nus | strip }} at NUS{% if member.time-nus %} ({{ member.time-nus }}){% endif %}</i>
+    <ul class="team-info">
+      {%- if member.phd %}
+      <li>PhD {{ member.phd }}.</li>
+      {%- endif -%}
+      {%- if member.next %}
+      <li>{{ member.next }}.</li>
+      {%- endif %}
+    </ul>
+    {%- endcase %}
+  </div>
+{%- if even_odd == 1 or forloop.last %}
+</div>
+{%- endif -%}
+{%- endfor %}
