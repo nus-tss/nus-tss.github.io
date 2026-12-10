@@ -6,7 +6,7 @@ permalink: /fuzzing/contact/index.html
 
 **Administration:** Vivien Hao (email: <vivien@nus.edu.sg>)
 
-**Principal Investigator:** [Prof Abhik Roychoudhury](https://www.comp.nus.edu.sg/~abhik/)
+**Principal Investigator:** [Prof Abhik Roychoudhury](https://abhikrc.com/)
 
 
 ### Location

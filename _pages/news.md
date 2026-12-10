@@ -157,11 +157,11 @@ permalink: /news/index.html
         </div>
         <div class="news-time">April, 2023</div>
         <div class="news-details">
-        Our PhD alumni <a href="https://shinhwei.com">Shin Hwei Tan</a> joins Concordia University as Gina Cody Research Chair Associate Professor!
+        Our PhD alumni <a href="https://www.shinhwei.com">Shin Hwei Tan</a> joins Concordia University as Gina Cody Research Chair Associate Professor!
         </div>
     </div>
     <div class="col-sm-4 mx-auto my-auto" align="center">
-        <a href="https://shinhwei.com"><img src="{{ 'images/news/shinhwei-studio.jpg' | relative_url }}" width="100" alt="Shin Hwei Tan"/></a>
+        <a href="https://www.shinhwei.com"><img src="{{ 'images/news/shinhwei-studio.jpg' | relative_url }}" width="100" alt="Shin Hwei Tan"/></a>
         <a href="https://www.concordia.ca"><img src="{{ 'images/news/concordia-logo.jpg' | relative_url }}" width="140" alt="Concordia University Logo"/></a>
     </div>
 </div>
@@ -217,12 +217,12 @@ permalink: /news/index.html
             August, 2022
         </div>
         <div class="news-details">
-            Our 5-year research MoE Tier 3 program on Automated Program Repair starts this month! We will also organize an event hosting several researchers from PL & SE, who give talks specifically focusing on testing, analysis, and repair. Check our <a href="https://nus-apr.github.io/launch-event/">Event Page</a> for more information, photos, and some of the recordings!
+            Our 5-year research MoE Tier 3 program on Automated Program Repair starts this month! We will also organize an event hosting several researchers from PL & SE, who give talks specifically focusing on testing, analysis, and repair. Check our <a href="https://nus-apr.github.io/events/launch-event.html">Event Page</a> for more information, photos, and some of the recordings!
         </div>
     </div>
     <div class="col-sm-4 mx-auto my-auto" align="center">
         <a href="https://nus-apr.github.io"><img src="{{ 'images/apr_logo_transparent.png' | relative_url }}" width="100" alt="APR Logo"/></a>
-        <a href="https://nus-apr.github.io/launch-event/"><img src="{{ 'images/news/launch-banner.jpeg' | relative_url }}" width="220" alt="APR Launch Event: November 11"/></a>
+        <a href="https://nus-apr.github.io/events/launch-event.html"><img src="{{ 'images/news/launch-banner.jpeg' | relative_url }}" width="220" alt="APR Launch Event: November 11"/></a>
     </div>
 </div>
 <br>

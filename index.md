@@ -51,7 +51,7 @@ We are the <b>Trustworthy and Secure Software (TSS)</b> group at the National Un
 ## Current Projects
 
 * <b> <a href="https://spartan-nus.github.io/agentfuture/">Agentic AI based Software of the future: from Scale to Trust</a> </b>, NRF Investigator Project (2026-31).
-* <b> <a href="https://ai-4-pr.github.io/">AI for Program Reasoning</a></b>, AI for Science (2026-30).
+* <b> <a href="https://ai4pr.github.io/">AI for Program Reasoning</a></b>, AI for Science (2026-30).
 * <a href = "https://nus-apr.github.io">Automated Program Repair</a>, MoE Tier3 project (2022-27).
 * <a href = "https://nus-tss.github.io/fuzzing"> Fuzz Testing</a>, CSA project (2023-27).
 
@@ -62,7 +62,7 @@ We are the <b>Trustworthy and Secure Software (TSS)</b> group at the National Un
 * <a href ="https://descartes.cnrsatcreate.cnrs.fr/wp-1-trustworthy-hybrid-ai/"> Descartes (Intelligent Decision Making for Smart Cities) </a> (2021 - 2026)
 * <a href = "https://www.comp.nus.edu.sg/~tsunami"> TSUNAMi: Trustworthy Systems from Un-trusted Component Amalgamations</a> (2015-20)
 * <a href = "https://www.comp.nus.edu.sg/~nsoe-tss">National Satellite of Excellence in Trustworthy Software Systems</a> (2018-22)
-* <a href ="https://www.comp.nus.edu.sg/~abhik/projects/moe10/project.html"> Analysis and Testing of Evolving Software</a> (really old!)
+* <a href ="https://abhikrc.com/projects/moe10/project.html"> Analysis and Testing of Evolving Software</a> (really old!)
 
 
 ## Recent News

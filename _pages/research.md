@@ -48,9 +48,9 @@ In our research group, we focus on **software testing and analysis**, **software
 Previously, amongst others, our team members were involved in the following projects:
 
 * [National Satellite of Excellence in Trustworthy Software Systems](https://www.comp.nus.edu.sg/~nsoe-tss), 2019-23.
-* [FuzzInfer: Fuzzing Protocol Implementations](https://fuzzinfer.github.io/), with DSO, 2019-21.
-* [Trustworthy systems from un-trusted component amalgamations](http://www.comp.nus.edu.sg/~tsunami/), 2015-20.
-* [Singapore Cyber-security Consortium](http://sgcsc.sg/), 2016-22.
+* FuzzInfer: Fuzzing Protocol Implementations, with DSO, 2019-21.
+* [Trustworthy systems from un-trusted component amalgamations](https://www.comp.nus.edu.sg/~tsunami/), 2015-20.
+* [Singapore Cyber-security Consortium](https://sgcsc.sg/), 2016-22.
 
 
 

@@ -104,7 +104,7 @@ IEEE/ACM International Conference on Software Engineering (ICSE), 2023
 ### Key Works
 
 **Coverage-based Greybox Fuzzing as Markov Chain**
-[{{page.pdf}}](http://www.comp.nus.edu.sg/~abhik/pdf/CCS16.pdf)
+[{{page.pdf}}](https://abhikrc.com/pdf/CCS16.pdf)
 <br>
 _Marcel Böhme, Van Thuan Pham, Abhik Roychoudhury_
 <br>
@@ -125,7 +125,7 @@ _Manuel Rigger, Zhendong Su_
 Proceedings of the ACM on Programming Languages (OOPSLA), 2020.
 
 **Smart Greybox Fuzzing**
-[{{page.pdf}}](https://abhikrc.com/pdf/TSE19AFLSmart.pdf)
+[{{page.pdf}}](https://thuanpv.github.io/publications/TSE19_aflsmart.pdf)
 &nbsp;[{{page.news}}](https://www.theregister.co.uk/2018/11/28/better_fuzzer_aflsmart/)
 &nbsp;[{{page.news}}](https://www.securityweek.com/researchers-introduce-smart-greybox-fuzzing)
 <br>
