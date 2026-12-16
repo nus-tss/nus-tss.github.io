@@ -12,7 +12,7 @@ In our research group, we focus on **software testing and analysis**, **software
   <tbody>
   <tr height="90px">
     <td class="align-middle text-center col-sm-2">
-      <a href="https://ai4pr.github.io/"><img src="{{ 'images/ai4pr.jpg' | relative_url }}" width="100" alt="Fuzzing Logo"/></a>
+      <a href="https://ai4pr.github.io/"><img src="{{ 'images/ai4pr.jpg' | relative_url }}" width="100" alt="AI4PR Logo"/></a>
     </td>
     <td class="align-middle col-sm-10">
       <a href="https://ai4pr.github.io/">AI for Program Reasoning</a>, National Research Foundation (NRF) AI for Science, 2026-30.
