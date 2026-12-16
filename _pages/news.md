@@ -4,6 +4,8 @@ title: "News"
 permalink: /news/index.html
 ---
 
+<img src="/images/TSSlogo.png" width="400" height="400" alt="TSS group working with emerging waves in tech"/>
+
 ## News
 
 * June 2026: NRF AI for Science project <a href="https://ai4pr.github.io/">AI for Program Reasoning</a> launched (2026-30).
