@@ -88,6 +88,11 @@ content:
           - name: alt
             label: Short description of the picture
             type: string
+          - name: border
+            label: Thin border around the picture
+            type: boolean
+            default: false
+            description: Useful for screenshots of papers or pictures with a white background.
       - name: body
         label: Full text (optional)
         type: rich-text
@@ -204,6 +209,10 @@ content:
         type: boolean
         default: true
         description: Turn off when the project has finished; it then moves to the past projects list.
+      - name: bold
+        label: Bold on the Home page
+        type: boolean
+        default: false
       - { name: logo, label: Logo (optional), type: image }
       - { name: logo_width, label: Logo width in pixels, type: number, default: 100 }
 

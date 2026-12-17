@@ -46,7 +46,7 @@ We are the <b>Trustworthy and Secure Software (TSS)</b> group at the National Un
 
 <ul>
 {%- for p in site.data.projects %}{% if p.current %}
-  <li>{% include project-line.html p=p %}</li>
+  <li>{% include project-line.html p=p bold=p.bold %}</li>
 {%- endif %}{% endfor %}
 </ul>
 

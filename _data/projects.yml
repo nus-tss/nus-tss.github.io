@@ -1,5 +1,6 @@
 # Research projects, shown on the Home page and the Research page.
 # Set "current: true" for ongoing projects and "current: false" for past ones.
+# "bold: true" shows the project name in bold on the Home page.
 # The logo is optional (only shown on the Research page for current projects).
 
 - name: "Agentic AI based Software of the future: from Scale to Trust"
@@ -7,6 +8,7 @@
   funding: NRF Investigator Project
   years: 2026-31
   current: true
+  bold: true
 
 - name: AI for Program Reasoning
   url: https://ai4pr.github.io/
@@ -15,6 +17,7 @@
   logo: /images/ai4pr.png
   logo_width: 100
   current: true
+  bold: true
 
 - name: Automated Program Repair
   url: https://nus-apr.github.io

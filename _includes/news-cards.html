@@ -21,7 +21,7 @@
   {%- if item.images.size > 0 %}
   <div class="col-sm-4 mx-auto my-auto" align="center">
     {%- for img in item.images %}
-    {%- capture tag %}<img src="{{ img.image | relative_url }}" width="{{ img.width | default: 200 }}" alt="{{ img.alt | default: item.title | escape }}" style="margin: 5px;" />{% endcapture %}
+    {%- capture tag %}<img src="{{ img.image | relative_url }}" width="{{ img.width | default: 200 }}" alt="{{ img.alt | default: item.title | escape }}" style="margin: 5px;{% if img.border %} border: 1px solid #555;{% endif %}" />{% endcapture %}
     {% assign link = img.link | strip %}{% if link != '' %}<a href="{{ link }}">{{ tag }}</a>{% else %}{{ tag }}{% endif %}
     {%- endfor %}
   </div>

@@ -7,6 +7,7 @@ images:
   - image: /images/news/semfix.png
     link: "https://abhikrc.com/pdf/ICSE13-SEMFIX.pdf"
     width: 300
+    border: true
     alt: "SemFix: Program Repair via Semantic Analysis"
 anchor: january-2023
 ---
