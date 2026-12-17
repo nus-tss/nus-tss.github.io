@@ -1,0 +1,31 @@
+{%- comment -%}
+  Full news entries (title, date, text and pictures).
+  Parameters:
+    include.items  - news documents, already filtered and sorted
+  Items without any text below the front matter only appear in the short list.
+  Content is edited in _news/ (or through Pages CMS); there is no need to edit this file.
+{%- endcomment -%}
+{%- for item in include.items -%}
+{%- assign has_body = item.content | strip | size -%}
+{%- if has_body > 0 %}
+<br>
+<div id="{{ item.anchor | default: item.slug }}"></div>
+<hr>
+<br>
+<div class="row">
+  <div class="{% if item.images.size > 0 %}col-sm-8{% else %}col-sm-12{% endif %}">
+    <div class="news-title">{{ item.title }}</div>
+    <div class="news-time">{{ item.date | date: "%B %Y" }}</div>
+    <div class="news-details">{{ item.content }}</div>
+  </div>
+  {%- if item.images.size > 0 %}
+  <div class="col-sm-4 mx-auto my-auto" align="center">
+    {%- for img in item.images %}
+    {%- capture tag %}<img src="{{ img.image | relative_url }}" width="{{ img.width | default: 200 }}" alt="{{ img.alt | default: item.title | escape }}" style="margin: 5px;{% if img.border %} border: 1px solid #555;{% endif %}" />{% endcapture %}
+    {% assign link = img.link | strip %}{% if link != '' %}<a href="{{ link }}">{{ tag }}</a>{% else %}{{ tag }}{% endif %}
+    {%- endfor %}
+  </div>
+  {%- endif %}
+</div>
+{%- endif -%}
+{%- endfor %}

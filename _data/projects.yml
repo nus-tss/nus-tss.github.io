@@ -1,0 +1,67 @@
+# Research projects, shown on the Home page and the Research page.
+# Set "current: true" for ongoing projects and "current: false" for past ones.
+# "bold: true" shows the project name in bold on the Home page.
+# The logo is optional (only shown on the Research page for current projects).
+
+- name: "Agentic AI based Software of the future: from Scale to Trust"
+  url: https://spartan-nus.github.io/agentfuture/
+  funding: NRF Investigator Project
+  years: 2026-31
+  current: true
+  bold: true
+
+- name: AI for Program Reasoning
+  url: https://ai4pr.github.io/
+  funding: National Research Foundation (NRF) AI for Science
+  years: 2026-30
+  logo: /images/ai4pr.png
+  logo_width: 100
+  current: true
+  bold: true
+
+- name: Automated Program Repair
+  url: https://nus-apr.github.io
+  funding: Ministry of Education (MoE) Tier3 program
+  years: 2022-27
+  logo: /images/apr_logo_transparent.png
+  logo_width: 80
+  current: true
+
+- name: Fuzz Testing
+  url: https://nus-tss.github.io/fuzzing
+  funding: CSA project
+  years: 2023-27
+  current: true
+
+- name: "Descartes: Intelligent Modeling for Decision Making in Critical Urban Systems"
+  url: https://descartes.cnrsatcreate.cnrs.fr/
+  years: 2021-26
+  logo: /images/descartes_logo.png
+  logo_width: 100
+  current: false
+
+- name: National Satellite of Excellence in Trustworthy Software Systems
+  url: https://www.comp.nus.edu.sg/~nsoe-tss
+  years: 2019-23
+  current: false
+
+- name: "FuzzInfer: Fuzzing Protocol Implementations"
+  url: https://fuzzinfer.github.io/
+  funding: with DSO
+  years: 2019-21
+  current: false
+
+- name: Singapore Cyber-security Consortium
+  url: http://sgcsc.sg/
+  years: 2016-22
+  current: false
+
+- name: "TSUNAMi: Trustworthy Systems from Un-trusted Component Amalgamations"
+  url: https://www.comp.nus.edu.sg/~tsunami
+  years: 2015-20
+  current: false
+
+- name: Analysis and Testing of Evolving Software
+  url: https://www.comp.nus.edu.sg/~abhik/projects/moe10/project.html
+  years: really old!
+  current: false

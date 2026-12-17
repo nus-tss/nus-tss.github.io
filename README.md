@@ -2,6 +2,23 @@
 
 This website uses [Jekyll](https://jekyllrb.com).
 
+**Non-technical editors:** see [EDITING.md](EDITING.md) — content can be edited
+through [Pages CMS](https://app.pagescms.org) without touching code.
+
+## Where the content lives
+
+| Content | File(s) | Shown on |
+|---|---|---|
+| News | `_news/*.md` (one file per item) | Home, News, Fuzz Testing → News |
+| Team | `_data/team/*.yml` | Team |
+| Research projects | `_data/projects.yml` | Home, Research |
+| Tools | `_data/tools.yml` | Technologies |
+| Editing forms | `.pages.yml` (Pages CMS config) | — |
+
+Page layouts are in `_pages/`, `index.md` and `_includes/news-*.html`; they
+read the files above and normally do not need editing.
+A news item without body text only appears as one line in the news lists.
+
 In order to test the website locally, you can use:
 ```
 bundle exec jekyll serve

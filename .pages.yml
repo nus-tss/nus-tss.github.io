@@ -1,0 +1,250 @@
+# Pages CMS configuration (https://pagescms.org).
+# This file describes the editing forms shown at https://app.pagescms.org.
+# It does not change how the website is built.
+
+settings:
+  content:
+    merge: true   # keep fields in a file that are not listed below
+
+media:
+  - name: images
+    label: Images
+    input: images
+    output: /images
+    categories: [image]
+    rename: safe
+  - name: files
+    label: Files (PDFs etc.)
+    input: files
+    output: /files
+    categories: [document, image]
+    rename: safe
+
+content:
+  # ---------------------------------------------------------------- News
+  - name: news
+    label: News
+    icon: News
+    type: collection
+    path: _news
+    filename: "{year}-{month}-{day}-{primary}.md"
+    view:
+      fields: [title, date, show_on_main, show_on_fuzzing]
+      primary: title
+      sort: [date, title]
+      search: [title, summary]
+      default:
+        sort: date
+        order: desc
+    create:
+      label: Add news
+    fields:
+      - name: title
+        label: Title
+        type: string
+        required: true
+        description: Headline of the news item.
+      - name: date
+        label: Date
+        type: date
+        required: true
+        options:
+          format: yyyy-MM-dd
+        description: Only the month and year are shown on the website. News is sorted by this date.
+      - name: summary
+        label: One-line summary (optional)
+        type: string
+        description: Shown in the short news list on the Home and News pages. If empty, the title is used.
+      - name: show_on_main
+        label: Show on Home and News pages
+        type: boolean
+        default: true
+      - name: show_on_fuzzing
+        label: Show on Fuzz Testing news page
+        type: boolean
+        default: false
+      - name: images
+        label: Pictures (optional)
+        type: object
+        list:
+          collapsible:
+            collapsed: false
+            summary: "{alt}"
+        fields:
+          - name: image
+            label: Picture
+            type: image
+            required: true
+            options:
+              path: images/news
+          - name: link
+            label: Link when the picture is clicked (optional)
+            type: string
+          - name: width
+            label: Width in pixels
+            type: number
+            default: 200
+            description: About 120 for a portrait photo, 200–300 for a wide photo.
+          - name: alt
+            label: Short description of the picture
+            type: string
+          - name: border
+            label: Thin border around the picture
+            type: boolean
+            default: false
+            description: Useful for screenshots of papers or pictures with a white background.
+      - name: body
+        label: Full text (optional)
+        type: rich-text
+        description: >-
+          If you leave this empty, the item only appears as one line in the news list.
+          If you write text here, a full news entry with the pictures is shown on the News page.
+      - name: anchor
+        type: string
+        hidden: true
+
+  # ---------------------------------------------------------------- Team
+  - name: team
+    label: Team
+    icon: UserGroup
+    type: group
+    items:
+      - name: team-professor
+        label: Professor
+        type: file
+        path: _data/team/professor.yml
+        list: true
+        fields:
+          - { name: name, label: Name, type: string, required: true }
+          - { name: photo, label: Photo, type: image, options: { path: images/team/individuals } }
+          - { name: role, label: Title / role, type: string }
+          - { name: website, label: Website, type: string }
+
+      - name: team-students
+        label: Current PhD students
+        type: file
+        path: _data/team/student.yml
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{name}"
+        fields:
+          - { name: name, label: Name, type: string, required: true }
+          - { name: photo, label: Photo, type: image, options: { path: images/team/individuals } }
+          - { name: joined, label: Joined (e.g. August 2024), type: string }
+          - { name: role, label: Role (e.g. PhD student), type: string }
+          - { name: topic, label: Research topic, type: string }
+          - { name: coadvisor, label: Co-advisor, type: string }
+          - { name: website, label: Website, type: string }
+
+      - name: team-staff
+        label: Current postdocs and research staff
+        type: file
+        path: _data/team/staff.yml
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{name}"
+        fields:
+          - { name: name, label: Name, type: string, required: true }
+          - { name: photo, label: Photo, type: image, options: { path: images/team/individuals } }
+          - { name: role, label: Role (e.g. Research Fellow), type: string }
+          - { name: info, label: Info (e.g. PhD Tsinghua U. (China)), type: string }
+          - { name: topic, label: Research topic, type: string }
+          - { name: website, label: Website, type: string }
+
+      - name: team-phd-alumni
+        label: PhD alumni
+        type: file
+        path: _data/team/phd-alumni.yml
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{name}"
+        fields:
+          - { name: name, label: Name, type: string, required: true }
+          - { name: photo, label: Photo, type: image, options: { path: images/team/individuals } }
+          - { name: graduated, label: Graduated (year), type: string }
+          - { name: coadvisor, label: Co-advisor, type: string }
+          - { name: thesis-title, label: Thesis title, type: string }
+          - { name: thesis-link, label: Thesis link, type: string }
+          - { name: award, label: Award, type: string }
+          - { name: next, label: Next position, type: string }
+          - { name: website, label: Website, type: string }
+
+      - name: team-postdoc-alumni
+        label: Post-doc alumni
+        type: file
+        path: _data/team/postdoc-alumni.yml
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{name}"
+        fields:
+          - { name: name, label: Name, type: string, required: true }
+          - { name: photo, label: Photo, type: image, options: { path: images/team/individuals } }
+          - { name: role-nus, label: Role at NUS (e.g. Research Fellow), type: string }
+          - { name: time-nus, label: Years at NUS (e.g. 2023-25), type: string }
+          - { name: phd, label: PhD from, type: string }
+          - { name: next, label: Next position, type: string }
+          - { name: website, label: Website, type: string }
+
+  # ------------------------------------------------------------ Projects
+  - name: projects
+    label: Research projects
+    icon: Microscope
+    type: file
+    path: _data/projects.yml
+    list:
+      collapsible:
+        collapsed: true
+        summary: "{name}"
+    fields:
+      - { name: name, label: Project name, type: string, required: true }
+      - { name: url, label: Website, type: string }
+      - { name: funding, label: Funding / programme (optional), type: string }
+      - { name: years, label: Years (e.g. 2026-30), type: string }
+      - name: current
+        label: Current project
+        type: boolean
+        default: true
+        description: Turn off when the project has finished; it then moves to the past projects list.
+      - name: bold
+        label: Bold on the Home page
+        type: boolean
+        default: false
+      - { name: logo, label: Logo (optional), type: image }
+      - { name: logo_width, label: Logo width in pixels, type: number, default: 100 }
+
+  # ---------------------------------------------------------------- Tools
+  - name: tools
+    label: Technologies (tools)
+    icon: Wrench01
+    type: file
+    path: _data/tools.yml
+    list:
+      collapsible:
+        collapsed: true
+        summary: "{category}"
+    fields:
+      - { name: category, label: Category, type: string, required: true }
+      - name: tools
+        label: Tools
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{name}"
+        fields:
+          - { name: name, label: Tool name, type: string, required: true }
+          - { name: url, label: Website, type: string }
+          - { name: description, label: Short description, type: string }
+          - name: papers
+            label: Papers
+            type: object
+            list: true
+            fields:
+              - { name: venue, label: Venue and year (e.g. ICSE 2016), type: string }
+              - { name: pdf, label: PDF link, type: string }
+          - { name: note, label: Note in brackets (e.g. released 2019), type: string }
+          - { name: award, label: Award (shown in red), type: string }

@@ -1,0 +1,9 @@
+{%- comment -%}
+  Team member photo URL. Accepts a bare file name in images/team/individuals/
+  (e.g. "abhik.jpg") or a full path chosen in Pages CMS (e.g. "/images/team/individuals/abhik.jpg").
+{%- endcomment -%}
+{%- if include.photo contains '/' -%}
+{{ include.photo | relative_url }}
+{%- else -%}
+{{ site.url }}{{ site.baseurl }}/images/team/individuals/{{ include.photo }}
+{%- endif -%}

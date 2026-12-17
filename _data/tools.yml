@@ -1,0 +1,102 @@
+# Tools shown on the Technologies page, grouped by category.
+# Each tool: name, url, description (Markdown allowed), optional papers
+# (venue + PDF link), optional note (shown in brackets) and optional award (shown in red).
+
+- category: Program repair tools
+  tools:
+    - name: FixMorph
+      url: https://fixmorph.github.io
+      description: Automated repair of Linux code
+      papers:
+        - venue: ISSTA 2021
+          pdf: https://abhikrc.com/pdf/ISSTA21.pdf
+      award: Best Artifact award
+    - name: CPR
+      url: https://cpr-tool.github.io
+      description: Concolic Program Repair tool
+      papers:
+        - venue: PLDI 2021
+          pdf: https://abhikrc.com/pdf/PLDI21.pdf
+      note: released April 2021
+    - name: Angelix
+      url: http://angelix.io
+      description: Semantic Program Repair
+      papers:
+        - venue: ICSE 2016
+          pdf: https://abhikrc.com/pdf/ICSE16-angelix.pdf
+      note: released February 2016
+    - name: SemFix
+      url: http://angelix.io#semfix
+      description: First semantic program repair tool
+      papers:
+        - venue: ICSE 2013
+          pdf: https://abhikrc.com/pdf/ICSE13-SEMFIX.pdf
+
+- category: Fuzz Testing tools
+  tools:
+    - name: VulnLoc
+      url: https://github.com/VulnLoc/VulnLoc
+      description: Vulnerability Localization in program binaries using fuzz testing
+      papers:
+        - venue: AsiaCCS 2021
+          pdf: https://abhikrc.com/pdf/AsiaCCS21.pdf
+    - name: AFLNet
+      url: https://github.com/aflnet/aflnet
+      description: A greybox fuzzer for network protocols
+      papers:
+        - venue: ICST 2020
+          pdf: https://abhikrc.com/pdf/AFLNet-ICST20.pdf
+      note: released 2020
+    - name: AFLSmart
+      url: https://github.com/aflsmart/aflsmart
+      description: Input-structure aware greybox fuzzing
+      papers:
+        - venue: TSE 2019
+          pdf: https://abhikrc.com/pdf/TSE19AFLSmart.pdf
+      note: released 2019
+    - name: AFLGo
+      url: https://github.com/aflgo/aflgo
+      description: A directed Greybox Fuzz testing tool built on [AFL](http://lcamtuf.coredump.cx/afl/)
+      papers:
+        - venue: CCS 2017
+          pdf: https://abhikrc.com/pdf/CCS17.pdf
+      note: released September 2017
+    - name: AFLFast
+      url: https://github.com/mboehme/aflfast
+      description: An improved Greybox Fuzz testing tool built on [AFL](http://lcamtuf.coredump.cx/afl/)
+      papers:
+        - venue: CCS 2016
+          pdf: https://abhikrc.com/pdf/CCS16.pdf
+        - venue: TSE 2019
+          pdf: https://abhikrc.com/pdf/TSE19.pdf
+      note: released August 2016
+
+- category: Other testing and analysis tools
+  tools:
+    - name: Developer Patches for Smart Contracts
+      url: https://github.com/Mayur1496/Developer-Fixes
+    - name: TimeMachine
+      url: https://github.com/DroidTest/TimeMachine
+      description: Android app fuzz testing tool. Avoids generating long event sequences by saving states.
+    - name: KLEESpectre
+      url: https://github.com/winter2020/kleespectre
+      description: A checker for Spectre vulnerabilities in programs using symbolic execution
+      note: released 2019
+    - name: oo7
+      url: https://github.com/winter2020/oo7
+      description: A checker for Spectre vulnerabilities in programs using taint analysis
+      note: released 2019
+    - name: CoreBench
+      url: http://www.comp.nus.edu.sg/~release/corebench
+      description: A set of benchmarks containing realistic regression errors, as opposed to seeded errors
+      papers:
+        - venue: ISSTA 2014
+          pdf: https://abhikrc.com/pdf/issta14.pdf
+    - name: Chronos for multi-cores
+      url: http://www.comp.nus.edu.sg/~rpembed/chronos-multi-core.html
+      description: the *first* execution time analysis tool for multi-core platforms.
+    - name: Chronos
+      url: http://www.comp.nus.edu.sg/~rpembed/chronos
+      description: Worst-case Execution Time (WCET) Analysis for C programs with users in around <font color="#FF0000">110</font> organizations (universities &amp; companies); used in under-graduate teaching in universities outside NUS, and successful participant in first WCET Tool Challenge in 2006.
+    - name: Memory Model Sensitive Assertion Checker for C# Programs
+      url: http://www.comp.nus.edu.sg/~release/mmchecker
