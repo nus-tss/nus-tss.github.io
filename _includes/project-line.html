@@ -1,0 +1,2 @@
+{%- comment -%} One project as "Name, funding, years." {%- endcomment -%}
+<a href="{{ include.p.url }}">{{ include.p.name }}</a>{% assign f = include.p.funding | strip %}{% assign y = include.p.years | strip %}{% if f != '' %}, {{ include.p.funding }}{% endif %}{% if y != '' %}, {{ include.p.years }}{% endif %}.

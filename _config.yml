@@ -13,6 +13,20 @@ include:
   - .htaccess
   - _pages
 
+# News items: one file per item in the _news/ folder.
+# They are shown on the News, Home and Fuzz Testing pages, not as pages of their own.
+collections:
+  news:
+    output: false
+
+exclude:
+  - README.md
+  - EDITING.md
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor
+
 # Exclude from processing.
 # The following items will not be processed, by default.
 # Any item listed under the `exclude:` key here will be automatically added to

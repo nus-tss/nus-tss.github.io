@@ -21,7 +21,7 @@ permalink: /team/index.html
 {% endif %}
 
 <div class="col-sm-6 clearfix column-buffer">
-  <img class="img-responsive team-pic" src="{{ site.url }}{{ site.baseurl }}/images/team/individuals/{{ member.photo }}"  />
+  <img class="img-responsive team-pic" src="{% include member-photo.html photo=member.photo %}"  />
   <h4>
     {% if member.website %}
       <a href="{{ member.website }}" target="_blank">{{ member.name }}</a>
@@ -62,7 +62,7 @@ permalink: /team/index.html
 {% endif %}
 
 <div class="col-sm-6 clearfix column-buffer">
-  <img class="img-responsive team-pic" src="{{ site.url }}{{ site.baseurl }}/images/team/individuals/{{ member.photo }}"  />
+  <img class="img-responsive team-pic" src="{% include member-photo.html photo=member.photo %}"  />
   <h4>
     {% if member.website %}
       <a href="{{ member.website }}" target="_blank">{{ member.name }}</a>
@@ -113,7 +113,7 @@ permalink: /team/index.html
 {% endif %}
 
 <div class="col-sm-6 clearfix column-buffer">
-  <img class="img-responsive team-pic" src="{{ site.url }}{{ site.baseurl }}/images/team/individuals/{{ member.photo }}"  />
+  <img class="img-responsive team-pic" src="{% include member-photo.html photo=member.photo %}"  />
   <h4>
     {% if member.website %}
       <a href="{{ member.website }}" target="_blank">{{ member.name }}</a>
@@ -164,7 +164,7 @@ permalink: /team/index.html
 {% endif %}
 
 <div class="col-sm-6 clearfix column-buffer">
-  <img class="img-responsive team-pic" src="{{ site.url }}{{ site.baseurl }}/images/team/individuals/{{ member.photo }}"  />
+  <img class="img-responsive team-pic" src="{% include member-photo.html photo=member.photo %}"  />
   <h4>
     {% if member.website %}
       <a href="{{ member.website }}" target="_blank">{{ member.name }}</a>
@@ -229,7 +229,7 @@ permalink: /team/index.html
 {% endif %}
 
 <div class="col-sm-6 clearfix column-buffer">
-  <img class="img-responsive team-pic" src="{{ site.url }}{{ site.baseurl }}/images/team/individuals/{{ member.photo }}"  />
+  <img class="img-responsive team-pic" src="{% include member-photo.html photo=member.photo %}"  />
   <h4>
     {% if member.website %}
       <a href="{{ member.website }}" target="_blank">{{ member.name }}</a>

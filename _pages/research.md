@@ -8,51 +8,33 @@ permalink: /research/index.html
 
 In our research group, we focus on **software testing and analysis**, **software security**, and **trustworthy systems**. More specifically, we contribute to the areas of agentic reasoning, symbolic reasoning, program repair and fuzz testing.
 
+{% comment %} Projects are edited in _data/projects.yml (or Pages CMS). {% endcomment %}
+
 ## Current Research Projects
 
 <table class="table table-borderless table-responsive-sm">
   <tbody>
+  {%- for p in site.data.projects %}{% if p.current %}
   <tr height="90px">
     <td class="align-middle text-center col-sm-2">
-      <a href="https://ai4pr.github.io/"><img src="{{ 'images/ai4pr.png' | relative_url }}" width="100" alt="AI4PR Logo"/></a>
+      {%- assign logo = p.logo | strip %}{%- if logo != '' %}
+      <a href="{{ p.url }}"><img src="{{ p.logo | relative_url }}" width="{{ p.logo_width | default: 100 }}" alt="{{ p.name | escape }} logo"/></a>
+      {%- endif %}
     </td>
     <td class="align-middle col-sm-10">
-      <a href="https://ai4pr.github.io/">AI for Program Reasoning</a>, National Research Foundation (NRF) AI for Science, 2026-30.
+      {% include project-line.html p=p %}
     </td>
   </tr>
-  
-  <tr height="90px">
-    <td class="align-middle text-center col-sm-2">
-      <a href="https://nus-apr.github.io"><img src="{{ 'images/apr_logo_transparent.png' | relative_url }}" width="80" alt="APR Logo"/></a>
-    </td>
-    <td class="align-middle col-sm-10">
-      <a href="https://nus-apr.github.io">Automated Program Repair</a>, Ministry of Education (MoE) Tier3 program, 2022-27.
-    </td>
-  </tr>
-  
-  <tr height="90px">
-    <td class="align-middle text-center col-sm-2">
-      <a href="https://descartes.cnrsatcreate.cnrs.fr/wp-1-trustworthy-hybrid-ai/"><img src="{{ 'images/descartes_logo.png' | relative_url }}" width="100" alt="Descartes Logo"/></a>
-    </td>
-    <td class="align-middle col-sm-10">
-      <a href="https://descartes.cnrsatcreate.cnrs.fr/">Descartes: Intelligent Modeling for Decision Making in Critical Urban Systems</a>, 2021-26.
-    </td>
-  </tr>
+  {%- endif %}{% endfor %}
   </tbody>
 </table>
 
-
-
-
 ## Past Research Projects
-
 
 Previously, amongst others, our team members were involved in the following projects:
 
-* [National Satellite of Excellence in Trustworthy Software Systems](https://www.comp.nus.edu.sg/~nsoe-tss), 2019-23.
-* [FuzzInfer: Fuzzing Protocol Implementations](https://fuzzinfer.github.io/), with DSO, 2019-21.
-* [Trustworthy systems from un-trusted component amalgamations](http://www.comp.nus.edu.sg/~tsunami/), 2015-20.
-* [Singapore Cyber-security Consortium](http://sgcsc.sg/), 2016-22.
-
-
-
+<ul>
+{%- for p in site.data.projects %}{% unless p.current %}
+  <li>{% include project-line.html p=p %}</li>
+{%- endunless %}{% endfor %}
+</ul>

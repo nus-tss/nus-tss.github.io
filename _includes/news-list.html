@@ -1,0 +1,18 @@
+{%- comment -%}
+  Short bulleted list of news items (one line each).
+  Parameters:
+    include.items  - news documents, already filtered and sorted
+    include.page   - URL of the page holding the full news cards ("" = this page)
+  Content is edited in _news/ (or through Pages CMS); there is no need to edit this file.
+{%- endcomment -%}
+<ul class="news-list">
+{%- for item in include.items -%}
+  {%- assign anchor = item.anchor | default: item.slug -%}
+  {%- assign text = item.summary | default: item.title | markdownify | remove: '<p>' | remove: '</p>' | strip -%}
+  {%- assign has_body = item.content | strip | size -%}
+  <li>{{ item.date | date: "%B %Y" }}:
+    {% if has_body > 0 and text contains '<a ' %}{{ text }}
+    {%- elsif has_body > 0 %}<a href="{{ include.page }}#{{ anchor }}">{{ text }}</a>
+    {%- else %}{{ text }}{% endif %}</li>
+{%- endfor -%}
+</ul>
