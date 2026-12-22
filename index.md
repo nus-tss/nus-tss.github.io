@@ -21,7 +21,8 @@ We are the <b>Trustworthy and Secure Software (TSS)</b> group at the National Un
   
   <div class="col-sm">
     <img src="./images/news/RoyFamily2026.JPG" alt="Roy Family Mentoring Workshop 2026"/>
-    	Roy Family Workshop on Graduate Mentoring with ASE 2026 in Munich.
+    	Roy Family Workshop on Graduate Mentoring with ASE 2026 in Munich. Organised by 
+      <a href="https://cispa.de/en/research/groups/boehme">Marcel Böhme</a> & <a href="https://mengrj.github.io/">Ruijie Meng</a>. 
   </div>
   <div class="col-sm">
     <img src="/images/team/tss.jpg" alt="Group Photo in Aug 2024"/>
