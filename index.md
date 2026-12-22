@@ -36,7 +36,7 @@ We are the <b>Trustworthy and Secure Software (TSS)</b> group at the National Un
   </div>
   <div class="col-sm">
     <img src="/images/team/P1.jpeg" alt="Recently graduated students in 2018"/>
-    	Not so recent photo: Lunch Photo with graduated students in 2018, with <a href="https://cispa.de/en/people/c01mabo">Marcel Böhme</a>, <a href="https://mechtaev.com/">Sergey Mechtaev</a>, <a href="https://thuanpv.github.io/">Van-Thuan Pham</a> and <a href="https://www.shinhwei.com/">Shin Hwei Tan</a>. 
+    	Not so recent photo: Lunch with graduated students in 2018, with <a href="https://cispa.de/en/people/c01mabo">Marcel Böhme</a>, <a href="https://mechtaev.com/">Sergey Mechtaev</a>, <a href="https://thuanpv.github.io/">Van-Thuan Pham</a>, <a href="https://www.shinhwei.com/">Shin Hwei Tan</a>. 
   </div>
 </div>
 
