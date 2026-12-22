@@ -19,7 +19,7 @@ We are the <b>Trustworthy and Secure Software (TSS)</b> group at the National Un
 <br>
 <div class="row">
   <div class="col-sm">
-    <img src="/images/news/RoyFamily.jpeg" alt="Roy Family Mentoring Workshop 2026"/>
+    <img src="/images/news/RoyFamily2026.jpeg" alt="Roy Family Mentoring Workshop 2026"/>
     	With academic family / friends at Roy Family Mentoring Workshop in Munich 2026. 
   </div>
   <div class="col-sm">
