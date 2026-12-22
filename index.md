@@ -19,8 +19,8 @@ We are the <b>Trustworthy and Secure Software (TSS)</b> group at the National Un
 <br>
 <div class="row">
   <div class="col-sm">
-    <img src="/images/news/WithGuests.JPG" alt="University Awards 2026"/>
-    	With guests at University Awards 2026 after receiving University Research Recognition Award.
+    <img src="/images/news/RoyFamily.jpeg" alt="Roy Family Mentoring Workshop 2026"/>
+    	With academic family / friends at Roy Family Mentoring Workshop in Munich 2026. 
   </div>
   <div class="col-sm">
     <img src="/images/team/tss.jpg" alt="Group Photo in Aug 2024"/>
