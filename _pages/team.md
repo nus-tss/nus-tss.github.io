@@ -4,7 +4,7 @@ title: "Team"
 permalink: /team/index.html
 ---
 
-<img src="/images/TSSlogo.png" width="400" height="400" alt="TSS group working with emerging waves in tech"/>
+<img src="/images/TSSlogo.jpg" width="400" height="400" alt="TSS group working with emerging waves in tech"/>
 
 <!-- Jump to [research staff](#research-staff), [PhD students](#phd-students), [PhD alumni](#phd-alumni), [post-doc alumni](#post-doc-alumni). -->
 
