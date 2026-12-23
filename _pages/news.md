@@ -4,7 +4,7 @@ title: "News"
 permalink: /news/index.html
 ---
 
-<img src="/images/TSSlogo.png" width="400" height="400" alt="TSS group working with emerging waves in tech"/>
+<img src="/images/TSSlogo.jpg" width="400" height="400" alt="TSS group working with emerging waves in tech"/>
 
 {% comment %}
   News items live in the _news/ folder, one file per item.
