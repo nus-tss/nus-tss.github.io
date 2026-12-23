@@ -4,7 +4,7 @@ title: "Research"
 permalink: /research/index.html
 ---
 
-<img src="/images/TSSlogo.png" width="400" height="400" alt="TSS group working with emerging waves in tech"/>
+<img src="/images/TSSlogo.jpg" width="400" height="400" alt="TSS group working with emerging waves in tech"/>
 
 In our research group, we focus on **software testing and analysis**, **software security**, and **trustworthy systems**. More specifically, we contribute to the areas of agentic reasoning, symbolic reasoning, program repair and fuzz testing.
 
