@@ -15,7 +15,7 @@ poster: <i class="fa fa-bar-chart"></i>
 news: <i class="fa fa-newspaper-o"></i>
 ---
 
-<img src="/images/TSSlogo.png" width="400" height="400" alt="TSS group working with emerging waves in tech"/>
+<img src="/images/TSSlogo.jpg" width="400" height="400" alt="TSS group working with emerging waves in tech"/>
 
 ## Software Benchmarks and Productivity Tools
 <br>
