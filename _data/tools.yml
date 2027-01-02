@@ -38,9 +38,17 @@
       papers:
         - venue: ICSE 2013
           pdf: https://abhikrc.com/pdf/ICSE13-SEMFIX.pdf
+          award: ICSE Most Influential Paper Award
 
 - category: Fuzz Testing tools
   tools:
+     - name: AFLGo
+      url: https://github.com/aflgo/aflgo
+      description: A directed Greybox Fuzz testing tool built on [AFL](http://lcamtuf.coredump.cx/afl/)
+      papers:
+        - venue: CCS 2017
+          pdf: https://abhikrc.com/pdf/CCS17.pdf
+      note: released September 2017, all started from a PhD course in NUS. 
     - name: VulnLoc
       url: https://github.com/VulnLoc/VulnLoc
       description: Vulnerability Localization in program binaries using fuzz testing
@@ -61,13 +69,6 @@
         - venue: TSE 2019
           pdf: https://abhikrc.com/pdf/TSE19AFLSmart.pdf
       note: released 2019
-    - name: AFLGo
-      url: https://github.com/aflgo/aflgo
-      description: A directed Greybox Fuzz testing tool built on [AFL](http://lcamtuf.coredump.cx/afl/)
-      papers:
-        - venue: CCS 2017
-          pdf: https://abhikrc.com/pdf/CCS17.pdf
-      note: released September 2017
     - name: AFLFast
       url: https://github.com/mboehme/aflfast
       description: An improved Greybox Fuzz testing tool built on [AFL](http://lcamtuf.coredump.cx/afl/)
@@ -80,8 +81,6 @@
 
 - category: Other testing and analysis tools
   tools:
-    - name: Developer Patches for Smart Contracts
-      url: https://github.com/Mayur1496/Developer-Fixes
     - name: TimeMachine
       url: https://github.com/DroidTest/TimeMachine
       description: Android app fuzz testing tool. Avoids generating long event sequences by saving states.
