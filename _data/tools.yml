@@ -42,13 +42,13 @@
 
 - category: Fuzz Testing tools
   tools:
-     - name: AFLGo
+    - name: AFLGo
       url: https://github.com/aflgo/aflgo
       description: A directed Greybox Fuzz testing tool built on [AFL](http://lcamtuf.coredump.cx/afl/)
       papers:
         - venue: CCS 2017
           pdf: https://abhikrc.com/pdf/CCS17.pdf
-      note: released September 2017, all started from a PhD course in NUS. 
+      note: released September 2017 all started from a PhD course in NUS. 
     - name: VulnLoc
       url: https://github.com/VulnLoc/VulnLoc
       description: Vulnerability Localization in program binaries using fuzz testing
