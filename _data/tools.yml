@@ -4,6 +4,13 @@
 
 - category: Program repair tools
   tools:
+    - name: AutoCodeRover
+      url: https://www.sonarsource.com/company/press-releases/sonar-acquires-autocoderover-to-supercharge-developers-with-ai-agents/
+      description: AI Agent for resolving software issues, using program analysis
+      papers:
+        - venue: ISSTA 2024
+          pdf: https://arxiv.org/pdf/2404.05427
+      award: Integrated into SonarQube as SonarQube Remediation Agent
     - name: FixMorph
       url: https://fixmorph.github.io
       description: Automated repair of Linux code
